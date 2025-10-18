@@ -1,0 +1,24 @@
+{
+  "name": "container-isolation-marketplace",
+  "owner": {
+    "name": "penguinmd",
+    "email": "myfourkids@gmail.com"
+  },
+  "metadata": {
+    "description": "Apple Container-based isolation tools for Claude Code",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "container-isolation",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/penguinmd/claude-container-isolation.git"
+      },
+      "description": "Create secure, isolated development environments using Apple Container technology",
+      "version": "1.0.0",
+      "keywords": ["container", "isolation", "security", "apple-container", "development-environment", "sandbox"],
+      "strict": true
+    }
+  ]
+}
